@@ -10,7 +10,7 @@
 - Giao diện thân thiện, dễ sử dụng
 
 ## Yêu cầu hệ thống
-sdfsdfasdfasf
+sửa tiếp
 - Node.js 14.x trở lên
 - MongoDB 4.x trở lên
 - Telegram Bot Token (cho tính năng thông báo)
